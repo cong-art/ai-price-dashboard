@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:18:49.989326+08:00",
+  "generated_at": "2026-12-03T05:45:50.168803+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "智能应用",
-      "date": "12-01",
-      "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
-      "desc": "科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。今日上下水版按下方步骤下单，仅需 799 元入手好价。先领 9 折券：点此领券点击下方卡片加购物车 1 件进入“京东购物”微信小程序 购物车实付 899 元小红书晒单返 100…",
+      "category": "巨头动态",
+      "date": "12-03",
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "desc": "谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/352.htm"
-    },
-    {
-      "category": "模型动态",
-      "date": "12-01",
-      "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
-      "desc": "《纽约时报》近日提醒旗下自由摄影师不要使用 Adobe Photoshop 2027，因为这款软件的部分功能会以用户无法察觉的方式，使用生成式 AI。过去几年，Adobe 一直在 Photoshop 及其他套件内加入大量 AI 工具…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/345.htm"
-    },
-    {
-      "category": "融资并购",
-      "date": "12-01",
-      "title": "OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
-      "desc": "OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。据报道，OceanBase 首席执行官杨冰同日向内部发送全员信，他写道，OceanBase 正站在一个新阶段的起点，从做出世界级的数据库，到成为一家全球化的 AI Data Infra 公司…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/320.htm"
-    },
-    {
-      "category": "产业合作",
-      "date": "12-01",
-      "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐",
-      "desc": "豆包官方刚刚宣布，给医护工作人员免费送会员。12 月 1 日，豆包工作发起“医护专项计划”，面向全国医生、护士群体免费发放 6 个月医疗体验会员套餐。豆包工作医生工作台也已全面上线，针对临床循证、文献检索、教学科研与科普患教等场景，为医护工作者提供权威、易用的专业服务…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/316.htm"
+      "link": "https://www.ithome.com/1/036/051.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-01",
-      "title": "腾讯光子推出 AI 互动影游 App“造化工坊”：打通 PC 创作 + 移动游玩，已上线 661 款作品",
-      "desc": "腾讯旗下光子工作室群于 11 月 24 日正式推出了其 AI 互动游戏平台“造化工坊”，定位为一站式 AI 互动叙事创作与体验空间。截至 12 月 1 日，该平台已上线 661 款互动影游类作品，覆盖恋爱、悬疑、科幻、古风等题材…",
+      "date": "12-02",
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "desc": "韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/315.htm"
+      "link": "https://www.ithome.com/1/036/048.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-02",
+      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "desc": "欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/046.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-02",
+      "title": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+      "desc": "OpenAI 宣布为 ChatGPT 增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查找演唱会、体育赛事、喜剧演出和剧场演出，并通过第三方票务平台链接继续购票…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/042.htm"
+    },
+    {
+      "category": "智能应用",
+      "date": "12-02",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+      "desc": "工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/037.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-02",
+      "title": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+      "desc": "OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/035.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-02",
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "desc": "亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/008.htm"
     },
     {
       "category": "算力硬件",
-      "date": "12-01",
-      "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
-      "desc": "DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。DeepSeek 官方表示，基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性…",
+      "date": "12-02",
+      "title": "机械革命星耀 15 柔光版轻薄本上架：AI 9 H 365，到手价 5949.15 元",
+      "desc": "机械革命 (Mechrevo) 现已在电商平台上架星耀 15 柔光版轻薄笔记本电脑。这一配置基于 AMD 锐龙 AI 9 H 365 处理器，具备 24GB LPDDR5 内存、1TB M.2 2280 SSD 存储，首发价 6999 元、国家补贴后到手价 5949.15 元…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/314.htm"
+      "link": "https://www.ithome.com/1/035/988.htm"
     },
     {
-      "category": "智能应用",
-      "date": "12-01",
-      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
-      "desc": "有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人…",
+      "category": "行业数据",
+      "date": "12-02",
+      "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+      "desc": "JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补偿方案，并自愿离开公司。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/296.htm"
-    },
-    {
-      "category": "智能应用",
-      "date": "12-01",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "desc": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/514239.html"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-01",
-      "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
-      "desc": "Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合，分解推理任务至最适芯片…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/216.htm"
+      "link": "https://www.ithome.com/1/035/957.htm"
     }
   ]
 }
