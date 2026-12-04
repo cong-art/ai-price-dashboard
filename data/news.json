@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:45:50.168803+08:00",
+  "generated_at": "2026-12-04T09:15:42.437315+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -9,75 +9,75 @@
   "news": [
     {
       "category": "巨头动态",
-      "date": "12-03",
-      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
-      "desc": "谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上…",
+      "date": "12-04",
+      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+      "desc": "谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/051.htm"
+      "link": "https://www.ithome.com/1/036/705.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-02",
-      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
-      "desc": "韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划…",
+      "date": "12-04",
+      "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+      "desc": "开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/048.htm"
+      "link": "https://www.ithome.com/1/036/704.htm"
+    },
+    {
+      "category": "融资并购",
+      "date": "12-04",
+      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+      "desc": "Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/699.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-02",
-      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
-      "desc": "欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害…",
+      "date": "12-04",
+      "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+      "desc": "美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示，AI 系统曾以类似“摩斯密码”的方式相互传递信息…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/046.htm"
+      "link": "https://www.ithome.com/1/036/694.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-04",
+      "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
+      "desc": "据《商业内幕》报道，加州大学洛杉矶分校数学教授陶哲轩宣称，他找到了解决 AI 生成的数学垃圾泛滥问题的办法。在美国国会一个小组委员会出席听证会时，陶哲轩提出，应调整科研资助的分配方式，将更多资金用于审查 AI 生成的大量数学解答，从中挖掘有价值的信息。“新的瓶颈不再是解题，而是理解解答…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/036/693.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-02",
-      "title": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
-      "desc": "OpenAI 宣布为 ChatGPT 增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查找演唱会、体育赛事、喜剧演出和剧场演出，并通过第三方票务平台链接继续购票…",
+      "date": "12-04",
+      "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
+      "desc": "谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/042.htm"
+      "link": "https://www.ithome.com/1/036/690.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-02",
-      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
-      "desc": "工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白…",
+      "date": "12-04",
+      "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+      "desc": "全球人形机器人市场在 2026 年第三季度延续扩张态势。根据 Counterpoint Research 人形机器人追踪数据，该季度全球人形机器人出货量突破 16000 台，带动 2026 年全年累计出货量超过 38000 台…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/037.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-02",
-      "title": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
-      "desc": "OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/035.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-02",
-      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
-      "desc": "亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/008.htm"
+      "link": "https://www.ithome.com/1/036/682.htm"
     },
     {
       "category": "算力硬件",
-      "date": "12-02",
-      "title": "机械革命星耀 15 柔光版轻薄本上架：AI 9 H 365，到手价 5949.15 元",
-      "desc": "机械革命 (Mechrevo) 现已在电商平台上架星耀 15 柔光版轻薄笔记本电脑。这一配置基于 AMD 锐龙 AI 9 H 365 处理器，具备 24GB LPDDR5 内存、1TB M.2 2280 SSD 存储，首发价 6999 元、国家补贴后到手价 5949.15 元…",
+      "date": "12-03",
+      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
+      "desc": "法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。IT之家从原报道获悉，马克龙表示：“欧洲别无选择，必须参与 AI 竞争，因为这关系到我们将如何塑造自己的未来…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/988.htm"
+      "link": "https://www.ithome.com/1/036/638.htm"
     },
     {
-      "category": "行业数据",
-      "date": "12-02",
-      "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
-      "desc": "JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补偿方案，并自愿离开公司。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化…",
+      "category": "巨头动态",
+      "date": "12-03",
+      "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
+      "desc": "Meta 今日正式推出 Muse Charm，售价 299 美元（IT之家注：现汇率约合 1,996 元人民币），仅在美国发售。这款产品定位为 AI 随身设备，可以让你的 AI 智能体随时在身边待命。据介绍，这款设备由 Meta 打造，用户可以自定义 Muse 的名字、外观和声音…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/957.htm"
+      "link": "https://www.ithome.com/1/036/635.htm"
     }
   ]
 }
