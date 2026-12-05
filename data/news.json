@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:15:42.437315+08:00",
+  "generated_at": "2026-12-05T16:07:14.412025+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "巨头动态",
-      "date": "12-04",
-      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
-      "desc": "谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/705.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-04",
-      "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
-      "desc": "开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/704.htm"
-    },
-    {
-      "category": "融资并购",
-      "date": "12-04",
-      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
-      "desc": "Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/699.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-04",
-      "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
-      "desc": "美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示，AI 系统曾以类似“摩斯密码”的方式相互传递信息…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/694.htm"
-    },
-    {
       "category": "开发者研究",
-      "date": "12-04",
-      "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
-      "desc": "据《商业内幕》报道，加州大学洛杉矶分校数学教授陶哲轩宣称，他找到了解决 AI 生成的数学垃圾泛滥问题的办法。在美国国会一个小组委员会出席听证会时，陶哲轩提出，应调整科研资助的分配方式，将更多资金用于审查 AI 生成的大量数学解答，从中挖掘有价值的信息。“新的瓶颈不再是解题，而是理解解答…",
+      "date": "12-05",
+      "title": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
+      "desc": "稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。他称，MiniMax M4 只是一个开始，虽然不会承诺 M4.1 的表现能够超越 Claude Opus 5.5…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/693.htm"
+      "link": "https://www.ithome.com/1/037/451.htm"
+    },
+    {
+      "category": "监管动态",
+      "date": "12-05",
+      "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
+      "desc": "英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同发布一套联合制定的原则。这套原则旨在确保 AI 未来的开发与部署最大限度地维护人的尊严、造福社会…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/449.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-04",
-      "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
-      "desc": "谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛…",
+      "date": "12-05",
+      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "desc": "Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/690.htm"
+      "link": "https://www.ithome.com/1/037/448.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-05",
+      "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+      "desc": "科技媒体 Neowin 昨日（12 月 4 日）发布博文，报道称微软计划下月（2027 年 1 月）为 Microsoft Edge 浏览器引入“修复问题”（Fix an issue）功能，通过 AI 辅助用户排除故障…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/445.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-04",
-      "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
-      "desc": "全球人形机器人市场在 2026 年第三季度延续扩张态势。根据 Counterpoint Research 人形机器人追踪数据，该季度全球人形机器人出货量突破 16000 台，带动 2026 年全年累计出货量超过 38000 台…",
+      "date": "12-05",
+      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+      "desc": "12 月 4 日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体在会上正式上线运行…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/682.htm"
-    },
-    {
-      "category": "算力硬件",
-      "date": "12-03",
-      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
-      "desc": "法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。IT之家从原报道获悉，马克龙表示：“欧洲别无选择，必须参与 AI 竞争，因为这关系到我们将如何塑造自己的未来…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/638.htm"
+      "link": "https://www.ithome.com/1/037/444.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-03",
-      "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
-      "desc": "Meta 今日正式推出 Muse Charm，售价 299 美元（IT之家注：现汇率约合 1,996 元人民币），仅在美国发售。这款产品定位为 AI 随身设备，可以让你的 AI 智能体随时在身边待命。据介绍，这款设备由 Meta 打造，用户可以自定义 Muse 的名字、外观和声音…",
+      "date": "12-05",
+      "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
+      "desc": "微软今天（12 月 5 日）面向 Experimental（未来平台）通道，推送 Windows 11 Build 29716.1001 预览版更新，新增“基于 USB4 的 RDMA”功能…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/036/635.htm"
+      "link": "https://www.ithome.com/1/037/420.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-05",
+      "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
+      "desc": "B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。此外，B站将为开发者开启快捷认证通道，帮其快速获得“AI 工程师”或“AI 研究员”官方认证，建立个人品牌影响力…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/401.htm"
+    },
+    {
+      "category": "AI 产业",
+      "date": "12-05",
+      "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
+      "desc": "淘宝闪购宣布进一步升级骑手无障碍功能，依托 AI 技术帮助听障骑手进行无障碍沟通，同时进一步保证其安全性。淘宝闪购表示，如今在智能尾灯与智能手环联动下，骑士能够通过震动感知后方来车；AI 预判下，可一键生成求助卡，覆盖绝大多数场景；现场语音可实时转文字，电子沟通卡上来回互动不卡壳…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/397.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-05",
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "desc": "科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows 11 应用程序…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/370.htm"
     }
   ]
 }
