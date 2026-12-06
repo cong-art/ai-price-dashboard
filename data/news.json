@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:07:14.412025+08:00",
+  "generated_at": "2026-12-06T15:53:15.828083+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "开发者研究",
-      "date": "12-05",
-      "title": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
-      "desc": "稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。他称，MiniMax M4 只是一个开始，虽然不会承诺 M4.1 的表现能够超越 Claude Opus 5.5…",
+      "category": "模型动态",
+      "date": "12-06",
+      "title": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引",
+      "desc": "国家知识产权局组织编制“人工智能 +”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能 +”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能 +”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/451.htm"
+      "link": "https://www.ithome.com/1/037/687.htm"
     },
     {
-      "category": "监管动态",
-      "date": "12-05",
-      "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
-      "desc": "英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同发布一套联合制定的原则。这套原则旨在确保 AI 未来的开发与部署最大限度地维护人的尊严、造福社会…",
+      "category": "模型动态",
+      "date": "12-06",
+      "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
+      "desc": "天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。这一硬件产品基于海光 1000 系列 CPU；可通过扩展槽安装后摩智能国产算力加速卡，最高可提供 320 TOPS INT8 弹性算力与 96GB 显存容量…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/449.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-05",
-      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
-      "desc": "Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/448.htm"
+      "link": "https://www.ithome.com/1/037/681.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-05",
-      "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
-      "desc": "科技媒体 Neowin 昨日（12 月 4 日）发布博文，报道称微软计划下月（2027 年 1 月）为 Microsoft Edge 浏览器引入“修复问题”（Fix an issue）功能，通过 AI 辅助用户排除故障…",
+      "date": "12-06",
+      "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+      "desc": "谷歌 DeepMind 工程师瓦伦 · 莫汉今天在 X 平台宣布，Antigravity 的周活跃用户已突破 500 万。这名工程师表示，为了庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，用户们可以继续提供反馈…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/445.htm"
+      "link": "https://www.ithome.com/1/037/679.htm"
     },
     {
-      "category": "智能应用",
-      "date": "12-05",
-      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
-      "desc": "12 月 4 日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体在会上正式上线运行…",
+      "category": "算力硬件",
+      "date": "12-06",
+      "title": "结合双方芯片：SiPearl、Axelera AI 共推欧洲首款主权人工智能专用服务器",
+      "desc": "欧洲两家芯片设计企业 SiPearl、Axelera AI 当地时间本月 3 日共同发布了欧洲首款主权人工智能专用服务器。该服务器结合了 SiPearl 的 Rhea1 CPU 与 Axelera AI 的 Europa AIPU…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/444.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-05",
-      "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
-      "desc": "微软今天（12 月 5 日）面向 Experimental（未来平台）通道，推送 Windows 11 Build 29716.1001 预览版更新，新增“基于 USB4 的 RDMA”功能…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/420.htm"
+      "link": "https://www.ithome.com/1/037/677.htm"
     },
     {
       "category": "开发者研究",
-      "date": "12-05",
-      "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
-      "desc": "B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。此外，B站将为开发者开启快捷认证通道，帮其快速获得“AI 工程师”或“AI 研究员”官方认证，建立个人品牌影响力…",
+      "date": "12-06",
+      "title": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
+      "desc": "MiniMax 今日举办 2026 伙伴日活动。据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。他复盘称，此前 M3 模型做得“非常不好”，M4 能够重新做到国内开源模型智能前沿，主要原因在于意识到“我们首先是一家大模型公司”…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/401.htm"
+      "link": "https://www.ithome.com/1/037/674.htm"
     },
     {
-      "category": "AI 产业",
-      "date": "12-05",
-      "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
-      "desc": "淘宝闪购宣布进一步升级骑手无障碍功能，依托 AI 技术帮助听障骑手进行无障碍沟通，同时进一步保证其安全性。淘宝闪购表示，如今在智能尾灯与智能手环联动下，骑士能够通过震动感知后方来车；AI 预判下，可一键生成求助卡，覆盖绝大多数场景；现场语音可实时转文字，电子沟通卡上来回互动不卡壳…",
+      "category": "算力硬件",
+      "date": "12-06",
+      "title": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470",
+      "desc": "德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro (IBP) 14 – Gen11 - AMD 笔记本电脑。这一型号拥有全铝机身，搭载锐龙 AI 9 HX 470 处理器…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/397.htm"
+      "link": "https://www.ithome.com/1/037/666.htm"
     },
     {
-      "category": "巨头动态",
-      "date": "12-05",
-      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
-      "desc": "科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows 11 应用程序…",
+      "category": "模型动态",
+      "date": "12-06",
+      "title": "芒米推出 AIR X Pro 掌机：骁龙 865 + 8GB + 128GB，5.5\" FHD，1199 元",
+      "desc": "芒米 (MANGMI) 现已推出 Android 掌机新品 AIR X Pro。这一型号基于高通骁龙 865 平台，配备 8GB LPDDR4X 内存、128GB UFS 2.1 存储，拥有一块 5.5\" 1920×1080 IPS LCD 屏幕（峰值亮度 450nits），售价 1,199 元…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/370.htm"
+      "link": "https://www.ithome.com/1/037/661.htm"
+    },
+    {
+      "category": "算力硬件",
+      "date": "12-06",
+      "title": "非 \"PRO\" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载",
+      "desc": "AMD 当前仅面向商业端推出了 \"Gorgon Halo\" 处理器，即锐龙 AI Max PRO 400 系列；消费级的锐龙 AI Max 还停留在 \"Strix Halo\" 上。不过，MINISFORUM（铭凡）已在其官网列出了搭载 AMD 锐龙 AI Max+ 495 处理器的迷你主机…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/651.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-06",
+      "title": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
+      "desc": "游戏行业分析机构 Alinea Analytics 发表统计称，Steam 在 2026 年 11 月上线了 11,127 项游戏、试玩版及 DLC 内容，其中约 1,925 项内容的峰值同时在线玩家数超过 10 人，占比约 17%；剩下超 9000 款游戏未能突破这一门槛…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/650.htm"
     }
   ]
 }
