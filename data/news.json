@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:53:15.828083+08:00",
+  "generated_at": "2026-12-07T16:40:00.356446+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "模型动态",
-      "date": "12-06",
-      "title": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引",
-      "desc": "国家知识产权局组织编制“人工智能 +”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能 +”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能 +”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展…",
+      "category": "巨头动态",
+      "date": "12-07",
+      "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS",
+      "desc": "彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/687.htm"
-    },
-    {
-      "category": "模型动态",
-      "date": "12-06",
-      "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
-      "desc": "天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。这一硬件产品基于海光 1000 系列 CPU；可通过扩展槽安装后摩智能国产算力加速卡，最高可提供 320 TOPS INT8 弹性算力与 96GB 显存容量…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/681.htm"
+      "link": "https://www.ithome.com/1/038/084.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-06",
-      "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
-      "desc": "谷歌 DeepMind 工程师瓦伦 · 莫汉今天在 X 平台宣布，Antigravity 的周活跃用户已突破 500 万。这名工程师表示，为了庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，用户们可以继续提供反馈…",
+      "date": "12-07",
+      "title": "AI 大模型周榜：Gemini 4 Carbon High 居首，GLM 5.4 首登场",
+      "desc": "Arena（arena.ai）平台最新一期大模型周榜（2026 年第 49 周，覆盖 2026-11-30 ~ 2026-12-06）已出炉。本期最大看点集中在国产模型的新面孔上：智谱 GLM 5.4 (Max) 分别在前端开发榜和智能体榜完成首秀…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/679.htm"
+      "link": "https://www.ithome.com/1/038/082.htm"
     },
     {
-      "category": "算力硬件",
-      "date": "12-06",
-      "title": "结合双方芯片：SiPearl、Axelera AI 共推欧洲首款主权人工智能专用服务器",
-      "desc": "欧洲两家芯片设计企业 SiPearl、Axelera AI 当地时间本月 3 日共同发布了欧洲首款主权人工智能专用服务器。该服务器结合了 SiPearl 的 Rhea1 CPU 与 Axelera AI 的 Europa AIPU…",
+      "category": "融资并购",
+      "date": "12-07",
+      "title": "李开复：中国 AI 将以压倒性低价普及",
+      "desc": "零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone，中国就如同谷歌的 Android。IT之家从原报道获悉，李开复表示，“美国 AI 或许会像 iPhone 一样，以高利润率创造巨额利润…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/677.htm"
-    },
-    {
-      "category": "开发者研究",
-      "date": "12-06",
-      "title": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
-      "desc": "MiniMax 今日举办 2026 伙伴日活动。据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。他复盘称，此前 M3 模型做得“非常不好”，M4 能够重新做到国内开源模型智能前沿，主要原因在于意识到“我们首先是一家大模型公司”…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/674.htm"
-    },
-    {
-      "category": "算力硬件",
-      "date": "12-06",
-      "title": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470",
-      "desc": "德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro (IBP) 14 – Gen11 - AMD 笔记本电脑。这一型号拥有全铝机身，搭载锐龙 AI 9 HX 470 处理器…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/666.htm"
+      "link": "https://www.ithome.com/1/038/014.htm"
     },
     {
       "category": "模型动态",
-      "date": "12-06",
-      "title": "芒米推出 AIR X Pro 掌机：骁龙 865 + 8GB + 128GB，5.5\" FHD，1199 元",
-      "desc": "芒米 (MANGMI) 现已推出 Android 掌机新品 AIR X Pro。这一型号基于高通骁龙 865 平台，配备 8GB LPDDR4X 内存、128GB UFS 2.1 存储，拥有一块 5.5\" 1920×1080 IPS LCD 屏幕（峰值亮度 450nits），售价 1,199 元…",
+      "date": "12-07",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "desc": "还有福利可以领取",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/515753.html"
+    },
+    {
+      "category": "模型动态",
+      "date": "12-07",
+      "title": "小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选",
+      "desc": "小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点发布，官方现已公布新品的外观海报。据介绍，小米 AI 眼镜 Pro 提供全新半圆小框，适合更多亚洲人脸型；经典 D 型方框，视觉收窄脸部轮廓；两款质感配色，钢琴黑、经典黑…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/661.htm"
+      "link": "https://www.ithome.com/1/038/007.htm"
     },
     {
       "category": "算力硬件",
-      "date": "12-06",
-      "title": "非 \"PRO\" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载",
-      "desc": "AMD 当前仅面向商业端推出了 \"Gorgon Halo\" 处理器，即锐龙 AI Max PRO 400 系列；消费级的锐龙 AI Max 还停留在 \"Strix Halo\" 上。不过，MINISFORUM（铭凡）已在其官网列出了搭载 AMD 锐龙 AI Max+ 495 处理器的迷你主机…",
+      "date": "12-07",
+      "title": "MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%",
+      "desc": "12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dream, Build in the Open」的主旨分享，会上介绍了 M4 语言模型与 H3 视频模型的最新进展…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/651.htm"
+      "link": "https://www.ithome.com/1/038/002.htm"
     },
     {
-      "category": "开发者研究",
-      "date": "12-06",
-      "title": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
-      "desc": "游戏行业分析机构 Alinea Analytics 发表统计称，Steam 在 2026 年 11 月上线了 11,127 项游戏、试玩版及 DLC 内容，其中约 1,925 项内容的峰值同时在线玩家数超过 10 人，占比约 17%；剩下超 9000 款游戏未能突破这一门槛…",
+      "category": "巨头动态",
+      "date": "12-07",
+      "title": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
+      "desc": "萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。在当地时间周一播出的安德森 · 霍洛维茨基金（a16z）播客节目中，这位 OpenAI 首席执行官提到，深度使用人工智能的初创企业 —— 例如仅有三名创始人…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/037/650.htm"
+      "link": "https://www.ithome.com/1/037/997.htm"
+    },
+    {
+      "category": "算力硬件",
+      "date": "12-07",
+      "title": "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦",
+      "desc": "在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。他表示，AI 短剧火爆和参与的人数有关系，AI 降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/996.htm"
+    },
+    {
+      "category": "监管动态",
+      "date": "12-07",
+      "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
+      "desc": "Anthropic 首席执行官达里奥 · 阿莫迪今天在 X 平台表示，他个人将深度参与倡导建立强有力的人工智能护栏，无论是在州层面还是联邦政府层面。IT之家注意到，这名 CEO 认为，在与美国国会沟通推进 AI 发展事宜时，采用相对非正式的监管框架或许效果更好…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/992.htm"
     }
   ]
 }
