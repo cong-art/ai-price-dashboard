@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:38:28.604248+08:00",
+  "generated_at": "2026-12-11T23:27:49.705189+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "巨头动态",
-      "date": "12-10",
-      "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
-      "desc": "美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。《时代》认为，随着人工智能能力持续提升，阿莫代伊及其领导的 Anthropic 正在成为影响全球人工智能发展进程的重要力量。阿莫代伊现年 43 岁…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/150.htm"
-    },
-    {
-      "category": "算力硬件",
-      "date": "12-10",
-      "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
-      "desc": "根据多个独立信源消息，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/134.htm"
-    },
-    {
-      "category": "模型动态",
-      "date": "12-10",
-      "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
-      "desc": "IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，建议零售价 2799 元，首发国补价 2379.15 元，以旧换新至高补贴 100 元，限时送 Xiaomi Tag BLE 版…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/115.htm"
-    },
-    {
       "category": "开发者研究",
-      "date": "12-10",
-      "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
-      "desc": "通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份 SVG 文件中，再通过浏览器渲染和 JavaScript 解码，实现多模态内容生成…",
+      "date": "12-11",
+      "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+      "desc": "闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。公告依据《生成式人工智能服务管理暂行办法》等法规制定，旨在维护平台交易秩序。闲鱼公告列出六类重点治理对象…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/101.htm"
+      "link": "https://www.ithome.com/1/040/761.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-11",
+      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "desc": "12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项目，而这次活动到场分享的四家企业分别是三顿半、哈啰、小鹏和汪氏皮影…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/757.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-11",
+      "title": "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》",
+      "desc": "近期 AI 逆向实现了很多有趣的项目，让不少设备有了新玩法。而其中最受大家关注的就包括让小米手机刷入苹果 iOS。此前，开发者 @江灵夏草 就在 REDMI K90 Pro Max 上成功刷入 iOS 17 系统…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/756.htm"
     },
     {
       "category": "模型动态",
-      "date": "12-10",
-      "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
-      "desc": "CD Projekt RED 首席财务官 Piotr Nielubowicz 近日接受路透社采访时表示，公司计划开发生成式 AI 工具，以提升工作效率。IT之家了解到，CDPR 目前正在开发多款游戏，包括《巫师》和《赛博朋克》系列新作、内部代号为 Project Hadar 的全新 IP…",
+      "date": "12-11",
+      "title": "雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深",
+      "desc": "雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。雷鸟 iO+ 宣称首次在彩色 AI 眼镜上实现了层次丰富的玳瑁效果，可选星云、摩卡两款配色，整机重量 45 克。配置方面，雷鸟 iO+ 将首发第四代彩色光学系统，搭载萤火光引擎 2.0 和蓝湖光波导 DUV…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/057.htm"
+      "link": "https://www.ithome.com/1/040/750.htm"
     },
     {
-      "category": "融资并购",
-      "date": "12-10",
-      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
-      "desc": "北京时间 12 月 10 日，据路透社报道，两位知情人士称，DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。DeepSeek 计划在 2 月 6 日前提交 IPO 申请，这一天恰逢中国最大年度假期春节的开始…",
+      "category": "智能应用",
+      "date": "12-11",
+      "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
+      "desc": "贾跃亭担任 CEO 的 FF EAI Robotics Ecosystem（FFR）宣布，已向美国工业设备及技术服务商 Hodge Industrial Technologies 交付旗舰全尺寸人形机器人 All New Futurist Ultra…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/041.htm"
+      "link": "https://www.ithome.com/1/040/749.htm"
+    },
+    {
+      "category": "模型动态",
+      "date": "12-11",
+      "title": "消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出",
+      "desc": "可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。多位参与内测的 AI 内容创作者反馈，新模型在大动作表现、角色及空间理解上表现突出，并可支持 45s 画面内容直出…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/748.htm"
     },
     {
       "category": "算力硬件",
-      "date": "12-10",
-      "title": "雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相",
-      "desc": "雷神科技官方宣布，将参加于 2027 年 1 月 6 日至 9 日在美国拉斯维加斯举行的 2027 年国际消费电子展（CES 2027），展位位于拉斯维加斯会议中心（LVCC）Central Hall 22145。据雷神科技介绍，其参展主题为“EASY TO WIN”…",
+      "date": "12-11",
+      "title": "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6",
+      "desc": "恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。据介绍，该芯片采用 6nm 制程工艺，集成多核 CPU 与大容量存储，算力较此前产品有所提升，同时集成双模蓝牙和低功耗 Wi-Fi 6…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/024.htm"
+      "link": "https://www.ithome.com/1/040/747.htm"
+    },
+    {
+      "category": "智能应用",
+      "date": "12-11",
+      "title": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
+      "desc": "宇树科技今日宣布开源机器人技能框架 Unitree RobotSkills，支持 R1-A7-D 等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。现在，简单编写一个技能，就能让机器人完成一项新任务，加快机器人走向物理世界。更多技能将持续更新…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/732.htm"
     },
     {
       "category": "模型动态",
-      "date": "12-10",
-      "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
-      "desc": "小米创办人、董事长兼 CEO 雷军今日发布视频，介绍了小米 AI 眼镜 Pro 智能识别功能。据雷军介绍，小米 AI 眼镜 Pro 可识别翻译菜单，并提供金融级虹膜支付能力。根据小米官方说明，这款眼镜搭载先进眼动追踪系统，小巧鼻托内藏有红外灯与微型高速镜头…",
+      "date": "12-11",
+      "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+      "desc": "七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315，质量仅 887.5g，厚度仅 14.85mm…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/023.htm"
-    },
-    {
-      "category": "AI 产业",
-      "date": "12-09",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "desc": "白菜价满血MiniMax H3",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/516214.html"
+      "link": "https://www.ithome.com/1/040/691.htm"
     }
   ]
 }
