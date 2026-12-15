@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:35:40.527268+08:00",
+  "generated_at": "2026-12-16T03:41:18.673328+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -9,75 +9,75 @@
   "news": [
     {
       "category": "巨头动态",
-      "date": "12-14",
-      "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
-      "desc": "OpenAI 正计划在美国得克萨斯州新建数据中心项目，所用土地租自一个靠水力压裂业务发家的亿万富豪家族，该家族与保守派政治势力关系密切。据报道，该计划名为“Project Primrose”，位于得克萨斯州伊斯特兰县，距离达拉斯向西约两小时车程，占地 3500 英亩，计划建设至少两座新数据中心…",
+      "date": "12-15",
+      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+      "desc": "谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/779.htm"
+      "link": "https://www.ithome.com/1/042/513.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-14",
-      "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
-      "desc": "苹果首席执行官约翰・特努斯（John Ternus）在柏林接受 OMR 创始人 Philipp Westermeyer 访谈时表示，自己每天多次使用 Siri AI 查找手机上的内容，并否认苹果在人工智能领域采取被动角色。特努斯在访谈中称，自己“每天用 Siri AI 很多次，来找我手机上的东西”…",
+      "date": "12-15",
+      "title": "OpenAI：2027 年将成为智能体企业元年",
+      "desc": "OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。2022 年 ChatGPT 发布，AI 聊天机器人时代就此开启…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/773.htm"
+      "link": "https://www.ithome.com/1/042/501.htm"
+    },
+    {
+      "category": "监管动态",
+      "date": "12-15",
+      "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
+      "desc": "国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。据北京日报报道，《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。目前，B站用户“吐嚎影院”的主页已无法搜索到“我爱我家”相关内容…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/494.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-14",
-      "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
-      "desc": "字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高 4K 的几何分辨率和 8K 的纹理分辨率，同时 Seed3D 3.0 针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求…",
+      "date": "12-15",
+      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "desc": "谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务，并在 Gemini 后台执行任务期间继续对话…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/766.htm"
+      "link": "https://www.ithome.com/1/042/492.htm"
     },
     {
-      "category": "智能应用",
-      "date": "12-14",
-      "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
-      "desc": "DeepSeek 今晚公布了 DeepSeek-V4.1-Flash-1214 更新。据介绍，DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型…",
+      "category": "巨头动态",
+      "date": "12-15",
+      "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+      "desc": "甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面交付，共部署 45.5 万颗 GB200 芯片，IT 负载达到 832MW…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/764.htm"
+      "link": "https://www.ithome.com/1/042/490.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-15",
+      "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期",
+      "desc": "Cloudflare 首席执行官马修 · 普林斯（Matthew Prince）近日接受 CNBC 采访，他认为从长远来看，AI 将让互联网变得更加安全。不过未来两年，人们将经历大量动荡和冲击，可能会有非常糟糕的事件发生。普林斯认为，许多漏洞本来就存在，AI 只是非常擅长发现它们…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/480.htm"
     },
     {
       "category": "模型动态",
-      "date": "12-14",
-      "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
-      "desc": "德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。据介绍，该功能由德国电信企业 ElevenLabs 与 OpenAI 合作打造，用户可在通话中说出 Hey Magenta，激活该功能…",
+      "date": "12-15",
+      "title": "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”",
+      "desc": "字节跳动于 12 月 14 日发布了豆包 iOS 端的 16.2.0 版本更新，应用封面 Logo 同步更换为新版头像。有网友晒出前后对比图，戏称“豆包已整容”，相关话题登上热搜。IT之家注意到，新版豆包头像仍保留棕色短发、红色围巾与浅蓝色圆形背景等识别元素，整体构图与旧版基本一致…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/751.htm"
+      "link": "https://www.ithome.com/1/042/460.htm"
     },
     {
-      "category": "巨头动态",
-      "date": "12-14",
-      "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
-      "desc": "腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。Hy ASR 3.0 已经上线元宝、腾讯云（TokenHub / 腾讯云语音识别 / 腾讯实时音视频 TRTC / 腾讯云 WAND…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/750.htm"
-    },
-    {
-      "category": "算力硬件",
-      "date": "12-14",
-      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
-      "desc": "韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元，涨幅达到 50%…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/679.htm"
-    },
-    {
-      "category": "模型动态",
-      "date": "12-14",
-      "title": "豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强",
-      "desc": "豆包工作今日宣布上线全新模型 Seed 2.2 Preview。官方表示，Seed 2.2 Preview 相较于上一代模型增加音频输入，多模态理解能力进一步增强。在面向专业工作的 Agent 能力表现上突出，游戏开发、Code to Video 和 3D 建模能力进步显著，模型性能进一步提升…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/678.htm"
+      "category": "开发者研究",
+      "date": "12-15",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "desc": "商汤SenseNova 6.9 Flash",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/517454.html"
     },
     {
       "category": "智能应用",
-      "date": "12-14",
-      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
-      "desc": "松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调…",
+      "date": "12-15",
+      "title": "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体",
+      "desc": "首届超算互联网科学智能体开发者峰会今日在北京国家会议中心举行。会上，国家超算互联网正式发布国内首个面向第五代科研范式的人机共研平台 ——SCNet 科学智能体，SCNet 科学智能体生态联盟同步成立。该峰会为光合组织 2026 人工智能创新大会（HAIC 2026）的核心论坛…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/041/665.htm"
+      "link": "https://www.ithome.com/1/042/454.htm"
     }
   ]
 }
