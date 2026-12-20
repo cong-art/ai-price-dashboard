@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:29:59.125865+08:00",
+  "generated_at": "2026-12-20T13:23:39.716856+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "巨头动态",
-      "date": "12-19",
-      "title": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-      "desc": "华尔街日报昨日（12 月 18 日）发布博文，报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管将重新直接负责安全团队。IT之家援引博文介绍，OpenAI 今年夏季的安排，是把研究与安全部门划归资历较浅、晋升迅速的高管 Mia Glaese 领导…",
+      "category": "智能应用",
+      "date": "12-20",
+      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+      "desc": "工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元。赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/483.htm"
+      "link": "https://www.ithome.com/1/044/694.htm"
+    },
+    {
+      "category": "融资并购",
+      "date": "12-20",
+      "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "desc": "今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/691.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-19",
-      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
-      "desc": "OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞…",
+      "date": "12-20",
+      "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+      "desc": "微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/481.htm"
+      "link": "https://www.ithome.com/1/044/686.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-20",
+      "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
+      "desc": "OpenAI 于当地时间 12 月 19 日发布了一篇预印本论文，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer Conjecture，简称 BSD 猜想）中关于秩的猜想，且该证明适用于有理数域上的所有椭圆曲线…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/681.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-19",
-      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
-      "desc": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅需 208 元，折合 8.5 元 / 月，每年仅需 101.9 元：天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接夸克目前已经支持 AI…",
+      "date": "12-20",
+      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "desc": "随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/467.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-19",
-      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
-      "desc": "英国卫报昨日（12 月 18 日）发布博文，称根据英国公司注册处披露的文件，Anthropic 公司 2025 年在英国的员工人均薪酬达 120 万英镑（IT之家注：现汇率约合 1,028.3 万元人民币），较 2024 年（56 万英镑（现汇率约合 479.9 万元人民币））增长 114.29%…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/448.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-19",
-      "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
-      "desc": "在接受 The HUGE* Conversation 采访时，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）表示，在他潜意识里，把 Claude 想象成一只金毛寻回犬（Golden Retriever）。IT之家注：金毛寻回犬常简称“金毛”，是一种体型中大型的犬种…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/437.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-19",
-      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
-      "desc": "腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。据悉，因资源紧张，当前订阅用户优先调用，未来有资源会逐步面向所有用户开放…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/423.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-19",
-      "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
-      "desc": "卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。IT之家注：卑诗大学全称不列颠哥伦比亚大学，创立于 1908 年，是加拿大卑诗省的公立研究型大学…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/412.htm"
-    },
-    {
-      "category": "开发者研究",
-      "date": "12-19",
-      "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
-      "desc": "Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/408.htm"
+      "link": "https://www.ithome.com/1/044/675.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-19",
-      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-      "desc": "特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。目前，相应商标仍在等待审核…",
+      "date": "12-20",
+      "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+      "desc": "外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/407.htm"
+      "link": "https://www.ithome.com/1/044/673.htm"
+    },
+    {
+      "category": "智能应用",
+      "date": "12-20",
+      "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+      "desc": "埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/671.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-20",
+      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+      "desc": "Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/664.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-20",
+      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "desc": "OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/660.htm"
     }
   ]
 }
