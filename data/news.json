@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:23:39.716856+08:00",
+  "generated_at": "2026-12-21T13:57:19.750585+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "智能应用",
-      "date": "12-20",
-      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
-      "desc": "工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元。赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现…",
+      "category": "开发者研究",
+      "date": "12-21",
+      "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+      "desc": "经过三年的努力，一名模组开发者宣布，他已经将《荒野大镖客：救赎》这款游戏所采用的 2010 年引擎的潜力发挥到了极致，如今终于可以收工了。网名为 BadassBaboon 的开发者在 Reddit 上宣布，其打造的《Reality Redemption》模组已正式完工…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/694.htm"
+      "link": "https://www.ithome.com/1/044/992.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-21",
+      "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+      "desc": "两周前，YouTube 博主 AnotherFunkingGamer 发现了一件怪事。由 Psygnosis 开发的 PS1 游戏《Team Buddies》竟然登陆了 Steam。然而…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/985.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-21",
+      "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "desc": "Anthropic 旗下开发工具包 Bun 于 12 月 18 日发布 1.5 版，新增提前编译（AOT）功能。Bun 是用于执行 JavaScript 和 TypeScript 程序的运行时，Claude Code 虽以独立可执行文件形式分发，但其程序底层使用 Bun 作为运行环境…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/931.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-21",
+      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "desc": "一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来，甚至还被免费公开发布。这让他萌生了彻底告别游戏开发的念头。网名为 Rozz Games 的开发者独自打造了复古街机风格赛车游戏《SPGP Super Polygon Grand…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/927.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-21",
+      "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+      "desc": "参考彭博社、The Crypto Times 上周报道，Anthropic 为 Terawulf 的一项债券发行提供贴息支持，以降低其数据中心“房东”的利息支出，此举创 AI 计算领域先河。由于资本市场对 Neocloud 企业信任度下降，Terawulf 面临更高的融资成本…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/889.htm"
     },
     {
       "category": "融资并购",
-      "date": "12-20",
-      "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
-      "desc": "今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz…",
+      "date": "12-21",
+      "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
+      "desc": "今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活的又一途径。市场研究机构 Sensor Tower 发布的报告显示，今年 1 月至 11 月，印度占星类应用的下载量超过 1.9 亿次，同比增长超过 100%…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/691.htm"
+      "link": "https://www.ithome.com/1/044/885.htm"
+    },
+    {
+      "category": "产业合作",
+      "date": "12-21",
+      "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
+      "desc": "12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”：每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/883.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-20",
-      "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
-      "desc": "微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升…",
+      "date": "12-21",
+      "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
+      "desc": "OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。OpenAI 已终止这些智能体的活动，目前没有发现此次事件对公司以外的任何人造成影响的证据…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/686.htm"
+      "link": "https://www.ithome.com/1/044/881.htm"
     },
     {
-      "category": "巨头动态",
-      "date": "12-20",
-      "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
-      "desc": "OpenAI 于当地时间 12 月 19 日发布了一篇预印本论文，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer Conjecture，简称 BSD 猜想）中关于秩的猜想，且该证明适用于有理数域上的所有椭圆曲线…",
+      "category": "算力硬件",
+      "date": "12-21",
+      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+      "desc": "尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/681.htm"
-    },
-    {
-      "category": "智能应用",
-      "date": "12-20",
-      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-      "desc": "随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/675.htm"
-    },
-    {
-      "category": "智能应用",
-      "date": "12-20",
-      "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
-      "desc": "外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/673.htm"
-    },
-    {
-      "category": "智能应用",
-      "date": "12-20",
-      "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
-      "desc": "埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/671.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-20",
-      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-      "desc": "Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/664.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-20",
-      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-      "desc": "OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/660.htm"
+      "link": "https://www.ithome.com/1/044/876.htm"
     }
   ]
 }
