@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:57:19.750585+08:00",
+  "generated_at": "2026-12-22T14:52:19.057210+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "开发者研究",
-      "date": "12-21",
-      "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
-      "desc": "经过三年的努力，一名模组开发者宣布，他已经将《荒野大镖客：救赎》这款游戏所采用的 2010 年引擎的潜力发挥到了极致，如今终于可以收工了。网名为 BadassBaboon 的开发者在 Reddit 上宣布，其打造的《Reality Redemption》模组已正式完工…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/992.htm"
-    },
-    {
-      "category": "开发者研究",
-      "date": "12-21",
-      "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
-      "desc": "两周前，YouTube 博主 AnotherFunkingGamer 发现了一件怪事。由 Psygnosis 开发的 PS1 游戏《Team Buddies》竟然登陆了 Steam。然而…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/985.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-21",
-      "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
-      "desc": "Anthropic 旗下开发工具包 Bun 于 12 月 18 日发布 1.5 版，新增提前编译（AOT）功能。Bun 是用于执行 JavaScript 和 TypeScript 程序的运行时，Claude Code 虽以独立可执行文件形式分发，但其程序底层使用 Bun 作为运行环境…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/931.htm"
-    },
-    {
-      "category": "开发者研究",
-      "date": "12-21",
-      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
-      "desc": "一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来，甚至还被免费公开发布。这让他萌生了彻底告别游戏开发的念头。网名为 Rozz Games 的开发者独自打造了复古街机风格赛车游戏《SPGP Super Polygon Grand…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/927.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-21",
-      "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
-      "desc": "参考彭博社、The Crypto Times 上周报道，Anthropic 为 Terawulf 的一项债券发行提供贴息支持，以降低其数据中心“房东”的利息支出，此举创 AI 计算领域先河。由于资本市场对 Neocloud 企业信任度下降，Terawulf 面临更高的融资成本…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/889.htm"
-    },
-    {
-      "category": "融资并购",
-      "date": "12-21",
-      "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
-      "desc": "今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活的又一途径。市场研究机构 Sensor Tower 发布的报告显示，今年 1 月至 11 月，印度占星类应用的下载量超过 1.9 亿次，同比增长超过 100%…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/885.htm"
-    },
-    {
       "category": "产业合作",
-      "date": "12-21",
-      "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
-      "desc": "12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”：每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减…",
+      "date": "12-22",
+      "title": "MiniMax 与四家国产 EDA 龙头企业达成战略合作：含华大九天、概伦电子、鸿芯微纳、芯和半导体",
+      "desc": "MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/883.htm"
+      "link": "https://www.ithome.com/1/045/673.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-21",
-      "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
-      "desc": "OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。OpenAI 已终止这些智能体的活动，目前没有发现此次事件对公司以外的任何人造成影响的证据…",
+      "date": "12-22",
+      "title": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
+      "desc": "Anthropic 已明确要求 Claude 不得杀害人类或夺走人类的主导权。当地时间 12 月 21 日，Anthropic 更新了《Claude 宪法》（Claude's Constitution），这份文件详细阐述了该公司希望 Claude 遵循的价值观和行为规范…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/881.htm"
+      "link": "https://www.ithome.com/1/045/665.htm"
     },
     {
-      "category": "算力硬件",
-      "date": "12-21",
-      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-      "desc": "尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心…",
+      "category": "巨头动态",
+      "date": "12-22",
+      "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
+      "desc": "Anthropic 内部估算显示，AI 最早有望在明年夏天实现实质性的递归自我改进，即无需人类干预就能自己构建和改进自己。据多名了解 Anthropic 内部目标的人士透露，按照这家旧金山 AI 企业的预期，到明年年中，AI 系统就有望在技术上具备通过递归自我改进开发新模型的能力…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/044/876.htm"
+      "link": "https://www.ithome.com/1/045/619.htm"
+    },
+    {
+      "category": "智能应用",
+      "date": "12-22",
+      "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
+      "desc": "纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/566.htm"
+    },
+    {
+      "category": "AI 产业",
+      "date": "12-22",
+      "title": "校园 AI 假条陡增，韩国加强管控",
+      "desc": "韩国校方发现，越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可，这引发了人们对学校出勤记录真实性的担忧。韩国教育部正计划对此加强管控。今年 11 月底至 12 月初的一项调查显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/562.htm"
+    },
+    {
+      "category": "AI 产业",
+      "date": "12-22",
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "desc": "奥特曼&达里奥专属小情歌笑拉了",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/518730.html"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-22",
+      "title": "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑",
+      "desc": "就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）又出面解释了为何禁止外界使用《堡垒之夜》等旗下游戏的内容训练 AI 模型。本月早些时候，斯威尼曾否认公司内部仍在讨论是否使用 AI 的说法…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/553.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-22",
+      "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
+      "desc": "浙江嵊泗县（shèng sì xiàn）和阿里公益、千问办公今日联合宣布，将在黄龙岛打造“Token 自由岛”，面向数字游民和旅居游客提供免费 AI 服务。游客按规则预约登岛，即可免费申领千问办公一年会员…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/545.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-22",
+      "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+      "desc": "Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/544.htm"
     }
   ]
 }
