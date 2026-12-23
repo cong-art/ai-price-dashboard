@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:52:19.057210+08:00",
+  "generated_at": "2026-12-23T14:18:52.842422+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "产业合作",
-      "date": "12-22",
-      "title": "MiniMax 与四家国产 EDA 龙头企业达成战略合作：含华大九天、概伦电子、鸿芯微纳、芯和半导体",
-      "desc": "MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代…",
+      "category": "模型动态",
+      "date": "12-23",
+      "title": "Mouse 发布 14\" 独显创意本 DAIV Z4-I7G60SR-C，质量约 1.38kg",
+      "desc": "日本 PC 制造商 Mouse 当地今日发布了创作笔记本电脑 DAIV Z4-I7G60SR-C。这一新品在 14\" 的机身中提供了 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU、99Whr 电池，整机质量仍仅有约 1.38kg…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/673.htm"
+      "link": "https://www.ithome.com/1/046/192.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-22",
-      "title": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
-      "desc": "Anthropic 已明确要求 Claude 不得杀害人类或夺走人类的主导权。当地时间 12 月 21 日，Anthropic 更新了《Claude 宪法》（Claude's Constitution），这份文件详细阐述了该公司希望 Claude 遵循的价值观和行为规范…",
+      "date": "12-23",
+      "title": "几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统",
+      "desc": "OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导，就能独立分析并攻破路由器固件。在 OpenAI 内部测试中，研究人员只给了模型一份热门路由器的固件，并设定了几句话攻击条件：攻击者只知道 SSID，没有 Wi-Fi 密码和管理员凭据…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/665.htm"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-22",
-      "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
-      "desc": "Anthropic 内部估算显示，AI 最早有望在明年夏天实现实质性的递归自我改进，即无需人类干预就能自己构建和改进自己。据多名了解 Anthropic 内部目标的人士透露，按照这家旧金山 AI 企业的预期，到明年年中，AI 系统就有望在技术上具备通过递归自我改进开发新模型的能力…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/619.htm"
+      "link": "https://www.ithome.com/1/046/191.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-22",
-      "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
-      "desc": "纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成…",
+      "date": "12-23",
+      "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+      "desc": "根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中，月之暗面旗下 Kimi K3.2 Flash 模型（max）达到 43 分，与旗舰 Kimi K3.1 Pro 模型持平…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/566.htm"
+      "link": "https://www.ithome.com/1/046/186.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-23",
+      "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
+      "desc": "OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。IT之家附上相关视频如下：在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/185.htm"
     },
     {
       "category": "AI 产业",
-      "date": "12-22",
-      "title": "校园 AI 假条陡增，韩国加强管控",
-      "desc": "韩国校方发现，越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可，这引发了人们对学校出勤记录真实性的担忧。韩国教育部正计划对此加强管控。今年 11 月底至 12 月初的一项调查显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/562.htm"
-    },
-    {
-      "category": "AI 产业",
-      "date": "12-22",
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "desc": "奥特曼&达里奥专属小情歌笑拉了",
+      "date": "12-23",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
       "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/518730.html"
-    },
-    {
-      "category": "开发者研究",
-      "date": "12-22",
-      "title": "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑",
-      "desc": "就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）又出面解释了为何禁止外界使用《堡垒之夜》等旗下游戏的内容训练 AI 模型。本月早些时候，斯威尼曾否认公司内部仍在讨论是否使用 AI 的说法…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/553.htm"
+      "link": "https://www.qbitai.com/2026/12/518952.html"
     },
     {
       "category": "巨头动态",
-      "date": "12-22",
-      "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
-      "desc": "浙江嵊泗县（shèng sì xiàn）和阿里公益、千问办公今日联合宣布，将在黄龙岛打造“Token 自由岛”，面向数字游民和旅居游客提供免费 AI 服务。游客按规则预约登岛，即可免费申领千问办公一年会员…",
+      "date": "12-23",
+      "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
+      "desc": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！全新生成式 3D 世界模型 —— Martel，正式亮相。难怪有网友直呼：Martel、Ada、Opus 5.6…… 今天也太疯狂了！有意思的是…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/545.htm"
+      "link": "https://www.ithome.com/1/046/182.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-22",
-      "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
-      "desc": "Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹…",
+      "date": "12-23",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "desc": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/518946.html"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-23",
+      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+      "desc": "根据 OpenAI 官方公告，GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/045/544.htm"
+      "link": "https://www.ithome.com/1/046/177.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-23",
+      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+      "desc": "阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/176.htm"
     }
   ]
 }
