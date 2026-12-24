@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:18:52.842422+08:00",
+  "generated_at": "2026-12-24T14:27:43.462666+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "模型动态",
-      "date": "12-23",
-      "title": "Mouse 发布 14\" 独显创意本 DAIV Z4-I7G60SR-C，质量约 1.38kg",
-      "desc": "日本 PC 制造商 Mouse 当地今日发布了创作笔记本电脑 DAIV Z4-I7G60SR-C。这一新品在 14\" 的机身中提供了 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU、99Whr 电池，整机质量仍仅有约 1.38kg…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/192.htm"
-    },
-    {
       "category": "巨头动态",
-      "date": "12-23",
-      "title": "几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统",
-      "desc": "OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导，就能独立分析并攻破路由器固件。在 OpenAI 内部测试中，研究人员只给了模型一份热门路由器的固件，并设定了几句话攻击条件：攻击者只知道 SSID，没有 Wi-Fi 密码和管理员凭据…",
+      "date": "12-24",
+      "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+      "desc": "科技媒体 Windows Central 于 12 月 22 日发布博文，报道称微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型，从现有的 Phi Silica 升级到 Aion 1.0 Instruct…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/191.htm"
+      "link": "https://www.ithome.com/1/046/812.htm"
     },
     {
       "category": "智能应用",
-      "date": "12-23",
-      "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
-      "desc": "根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中，月之暗面旗下 Kimi K3.2 Flash 模型（max）达到 43 分，与旗舰 Kimi K3.1 Pro 模型持平…",
+      "date": "12-24",
+      "title": "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
+      "desc": "影驰 (GALAX) 今日正式发布 3 款 AI 智能体主机。从机身上的标志可以看出，这三款新品实际上来自影驰母公司同德 (Palit) ，与同德本周早些时候推出的迷你主机类似但有差异。XTR Station 395 (PLUS) 基于 AMD 锐龙 AI Max+ 395 处理器…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/186.htm"
+      "link": "https://www.ithome.com/1/046/807.htm"
+    },
+    {
+      "category": "融资并购",
+      "date": "12-24",
+      "title": "“追觅系”机器人公司魔法原子否认“被变卖”传闻：相关报道信息不实，按既定规划推进融资工作",
+      "desc": "日前有传闻称追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。对此，魔法原子方面今日向《每日经济新闻》表示，相关报道信息不实。魔法原子目前业务运营和团队运转正常，按既定规划推进融资工作，目前没有“打包出售”或“变卖”公司…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/806.htm"
+    },
+    {
+      "category": "智能应用",
+      "date": "12-24",
+      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+      "desc": "鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景，加速推动 AI 机器人的实际商业化应用…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/803.htm"
     },
     {
       "category": "巨头动态",
-      "date": "12-23",
-      "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
-      "desc": "OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。IT之家附上相关视频如下：在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符…",
+      "date": "12-24",
+      "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
+      "desc": "腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进日常工作、前端编程、电脑操作等能力，适用于高频生产力任务。据腾讯介绍，在自愿反馈案例中，Hy4.1 flash 相比 Hy4 flash 提速 25%…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/185.htm"
+      "link": "https://www.ithome.com/1/046/799.htm"
     },
     {
       "category": "AI 产业",
-      "date": "12-23",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "date": "12-24",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "desc": "AI办公四强浮出水面。",
       "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/518952.html"
+      "link": "https://www.qbitai.com/2026/12/519165.html"
     },
     {
-      "category": "巨头动态",
-      "date": "12-23",
-      "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
-      "desc": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！全新生成式 3D 世界模型 —— Martel，正式亮相。难怪有网友直呼：Martel、Ada、Opus 5.6…… 今天也太疯狂了！有意思的是…",
+      "category": "智能应用",
+      "date": "12-24",
+      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+      "desc": "负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花费的时间，甚至超过了使用这款软件节省的时间。英国警务人工智能机构 PoliceAI 负责人亚历克斯 · 默里（Alex Murray）表示，鉴于美国警方的试验结果…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/182.htm"
+      "link": "https://www.ithome.com/1/046/798.htm"
     },
     {
-      "category": "巨头动态",
-      "date": "12-23",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "desc": "虚拟细胞研发的新药正式进入人体试验阶段。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/518946.html"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-23",
-      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
-      "desc": "根据 OpenAI 官方公告，GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线…",
+      "category": "智能应用",
+      "date": "12-24",
+      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+      "desc": "12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/177.htm"
+      "link": "https://www.ithome.com/1/046/795.htm"
     },
     {
-      "category": "巨头动态",
-      "date": "12-23",
-      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
-      "desc": "阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）…",
+      "category": "智能应用",
+      "date": "12-24",
+      "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
+      "desc": "据《The Register》报道，在纽约 QCon AI 大会上，领英、Honeycomb.io 和 DoorDash 的技术人员分享了各自如何管好生产环境中的智能体。领英：分层设计命令行接口，只读不改在领英，工作负载一旦出现异常，AI 智能体就能帮基础设施工程师先做一轮排查…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/046/176.htm"
+      "link": "https://www.ithome.com/1/046/788.htm"
     }
   ]
 }
