@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:35:19.519268+08:00",
+  "generated_at": "2026-12-26T14:19:50.779437+08:00",
   "sources": [
     "IT之家",
     "量子位"
@@ -8,76 +8,76 @@
   "count": 9,
   "news": [
     {
-      "category": "巨头动态",
-      "date": "12-25",
-      "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
-      "desc": "市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。CounterPoint 认为，随着谷歌将 Gemini 深度整合至手机、笔记本电脑和智能家居设备，以及亚马逊推动 Alexa 向 Alexa+ 等高级 AI 能力演进…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/416.htm"
-    },
-    {
       "category": "智能应用",
-      "date": "12-25",
-      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
-      "desc": "Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。R1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够…",
+      "date": "12-26",
+      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+      "desc": "据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高，出货量占到全球九成以上。中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/403.htm"
-    },
-    {
-      "category": "智能应用",
-      "date": "12-25",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519396.html"
-    },
-    {
-      "category": "巨头动态",
-      "date": "12-25",
-      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
-      "desc": "据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了多名 Meta 员工对 AI 模型训练方式的担忧，其中一人承认，公司从其他网站的内容中获益，却没有与内容提供方分享收益…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/376.htm"
+      "link": "https://www.ithome.com/1/047/869.htm"
     },
     {
       "category": "AI 产业",
-      "date": "12-25",
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "desc": "方言也没问题",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519374.html"
+      "date": "12-26",
+      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+      "desc": "纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。“我们要严厉打击租房骗局。纽约人有权知道，自己看到的究竟是真实的公寓，还是 AI 生成的垃圾内容…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/824.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-26",
+      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+      "desc": "Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型，在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/811.htm"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-26",
+      "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+      "desc": "科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验，在单个二维码中塞入完整文本转语音（TTS）模型。用户扫码后会打开一个网页，无需下载任何模型文件，就能让网页把文字读出来…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/808.htm"
     },
     {
       "category": "算力硬件",
-      "date": "12-25",
-      "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
-      "desc": "MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计，具备 240 TOPS 整数 AI 算力，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息…",
+      "date": "12-26",
+      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+      "desc": "继今年 9 月发布的英特尔酷睿 Ultra 9 处理器 185H 款后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/337.htm"
-    },
-    {
-      "category": "模型动态",
-      "date": "12-25",
-      "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
-      "desc": "@棋士柯洁 昨日（12 月 24 日）发布微博，分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/336.htm"
-    },
-    {
-      "category": "监管动态",
-      "date": "12-25",
-      "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
-      "desc": "国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/335.htm"
+      "link": "https://www.ithome.com/1/047/806.htm"
     },
     {
       "category": "融资并购",
-      "date": "12-25",
-      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
-      "desc": "由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻于 12 月 24 日揭晓。入选的 2026 年国际十大科技新闻分别是：规模最大生物学 AI 模型进化到“设计”生命今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果…",
+      "date": "12-26",
+      "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+      "desc": "据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。雇主希望员工具备批判性思维、创造力和判断力，懂得如何用好这些工具。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/302.htm"
+      "link": "https://www.ithome.com/1/047/805.htm"
+    },
+    {
+      "category": "开发者研究",
+      "date": "12-26",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "desc": "Claude此前就被质疑故意搞砸AI研究",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519593.html"
+    },
+    {
+      "category": "AI 产业",
+      "date": "12-26",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "desc": "6.3 Astra薅羊毛，薅了个寂寞",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519541.html"
+    },
+    {
+      "category": "巨头动态",
+      "date": "12-26",
+      "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+      "desc": "科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助，把现有幻灯片转换为带旁白的视频…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/798.htm"
     }
   ]
 }
